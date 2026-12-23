@@ -32,5 +32,9 @@ Requires Windows and the [.NET 8 SDK](https://dotnet.microsoft.com/download).
 - Dependencies are detected by pattern matching (C# by namespace) for Python, JavaScript, TypeScript, C# and C++
 - `.git`, `node_modules`, `bin`, `obj`, `__pycache__` and `.venv` are skipped
 
+##Support
+
+BTC - bc1qejzp0ljq44tmqgcqp97v3y3dpfr7sc69xdnezu
+
 ## License
 [MIT](LICENSE) © 2026 wekmanss
