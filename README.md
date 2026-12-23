@@ -1,4 +1,4 @@
-# CodeLens Studio
+# ProjectAtlas
 
 A Windows desktop app that turns a project folder into an animated, interactive map.
 Built with C# and WinForms, with custom GDI+ rendering and no third-party packages.
